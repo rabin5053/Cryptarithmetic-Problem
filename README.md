@@ -1,7 +1,7 @@
 <h1>ExpNo 8 : Solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python</h1> 
-<h3>Name: Sarankumar V              </h3>
-<h3>Register Number:212224220089       </h3>
-<h3>Date: 12.03.2026 </h3>
+<h3>Name: R RABIN            </h3>
+<h3>Register Number:212224230213     </h3>
+<h3>Date: 03.12.2026 </h3>
 <H3>Aim:</H3>
 <p>
     To solve Cryptarithmetic Problem,a CSP(Constraint Satisfaction Problem) using Python
